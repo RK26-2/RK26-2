@@ -169,9 +169,12 @@ Practised network security monitoring using Wireshark and Suricata.
 
 ✅ IBM Introduction to Cybersecurity Essentials
 
-✅ IBM Cybersecurity Assessment:CompTIA Security+ & CYSA+
+✅ IBM Cybersecurity Assessment: CompTIA Security+ & CYSA+
 
 ✅ NCFE CACHE Level 2 certificate in Mental Health First Aid and Advocacy in the Workplace
+
+📜 [View My Certifications & Qualifications](./Certifications/README.md)
+
 
 🎓 Degree in Information Science  
 🎓 Postgraduate Diploma in Information Science  
@@ -216,9 +219,9 @@ networking, and learning from experienced security practitioners.
 
 📍 Based in London, UK
 
-💼 LinkedIn: [https://linkedin.com/in/rdk278]
+💼 LinkedIn: https://linkedin.com/in/rdk278
 
-📧 Email: [rk0712gk@gmail.com]
+📧 Email: rk0712gk@gmail.com
 
 🔗 GitHub: https://github.com/RK26-2
 
