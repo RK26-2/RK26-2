@@ -17,7 +17,7 @@ security operations, and incident response.
 
 [🔗 Verify My CompTIA Security+ Certification](https://www.credly.com/go/3Hkzbud13xxBZQNPYkQKsQ)
 
-[![CompTIA Security+ Badge]](BADGE-IMAGE-URL)(https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
+[![CompTIA Security+ Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
 
 
 ### NCFE Level 3 Certificate in Cyber Security
@@ -50,6 +50,7 @@ security operations, and incident response.
 ### 🛡️ IBM Generative AI Essentials Certificate
 
 [🔗 Verify My IBM Generative AI Essentials Certification](https://www.coursera.org/account/accomplishments/verify/I8D1RUVHI6Z5)
+
 [![IBM Generative AI Essential Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/c02383b1-b371-4424-93ea-e4f9054a9152/public_url)
 
 
