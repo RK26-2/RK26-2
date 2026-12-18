@@ -48,7 +48,9 @@ security operations, and incident response.
 
 ### 🛡️ IBM Generative AI Essentials Certificate
 
-[🔗 Verify My IBM Generative AI Essentials Certification](https://www.coursera.org/account/accomplishments/verify/I8D1RUVHI6Z5) 
+[🔗 Verify My IBM Generative AI Essentials Certification](https://www.coursera.org/account/accomplishments/verify/I8D1RUVHI6Z5)
+[![IBM Generative AI Essential Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/c02383b1-b371-4424-93ea-e4f9054a9152/public_url)
+
 
 
 ## 🎓 Academic Qualifications
