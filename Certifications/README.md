@@ -17,7 +17,7 @@ security operations, and incident response.
 
 [🔗 Verify My CompTIA Security+ Certification](https://www.credly.com/go/3Hkzbud13xxBZQNPYkQKsQ)
 
-[![CompTIA Security+ Badge]](https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
+[![CompTIA Security+ Badge]](BADGE-IMAGE-URL)(https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
 
 
 ### NCFE Level 3 Certificate in Cyber Security
@@ -37,6 +37,7 @@ security operations, and incident response.
 [🔗 Verify My Google Cybersecurity Certification](https://www.credly.com/go/V2USsCCfxrwcLK9dpD2MKA) 
 
 [![Google Cybersecurity Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/f53b30f2-183b-471d-b34e-0574cf9e71d3/public_url)
+
 
 
 ### 🛡️ IBM Introduction to Cybersecurity Essentials Certificate & Badge
