@@ -17,7 +17,7 @@ security operations, and incident response.
 
 [🔗 Verify My CompTIA Security+ Certification](https://www.credly.com/go/3Hkzbud13xxBZQNPYkQKsQ)
 
-[![CompTIA Security+ Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
+[![CompTIA Security+ Badge]](https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
 
 
 ### NCFE Level 3 Certificate in Cyber Security
