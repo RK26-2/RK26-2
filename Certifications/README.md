@@ -25,12 +25,12 @@ security operations, and incident response.
 
 
 
-### NCFE Level 3 Certificate in Cyber Security
+### 🛡️ NCFE Level 3 Certificate in Cyber Security
 - Cybersecurity principles and practices
 - Threat identification and prevention
 - Security controls and risk management
 
-### 🛡️ Verification: Available upon request.
+###  Verification: Available upon request.
 
 
 
@@ -102,4 +102,4 @@ security operations, and incident response.
 ## 🔗 Credential Verification
 
 Verification links for professional certifications
-will be added where available.
+are added where available.
