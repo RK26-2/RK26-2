@@ -17,8 +17,11 @@ security operations, and incident response.
 
 [🔗 Verify My CompTIA Security+ Certification](https://www.credly.com/go/3Hkzbud13xxBZQNPYkQKsQ)
 
-[![CompTIA Security+ Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url)
-
+<a href="https://www.credly.com/badges/7324fdc9-4fef-433e-b58e-539f70c5c280/public_url">
+  <img src="comptia-security-ce-certification.png"
+       alt="CompTIA Security+ Badge"
+       width="150">
+</a>
 
 ### NCFE Level 3 Certificate in Cyber Security
 - Cybersecurity principles and practices
@@ -35,6 +38,12 @@ security operations, and incident response.
 ### 🛡️ Google Cybersecurity Professional Certificate & Badge
 
 [🔗 Verify My Google Cybersecurity Certification](https://www.credly.com/go/V2USsCCfxrwcLK9dpD2MKA) 
+
+<a href="https://www.credly.com/badges/f53b30f2-183b-471d-b34e-0574cf9e71d3/public_url">
+  <img src="google-professional-cybersecurity-certificate-v-2.png"
+       alt="Google Professional Cybersecurity Badge"
+       width="150">
+</a>
 
 [![Google Cybersecurity Badge](BADGE-IMAGE-URL)](https://www.credly.com/badges/f53b30f2-183b-471d-b34e-0574cf9e71d3/public_url)
 
