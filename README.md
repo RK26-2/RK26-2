@@ -1,5 +1,5 @@
 # Hi, I'm Rozina Khatun 👋
-### 🛡️ Aspiring SOC Analyst | Cybersecurity | Incident Response
+### 🛡️ SOC Analyst | Cybersecurity | Incident Response
 
 📍 London, United Kingdom  
 🎯 Open to Entry-Level SOC Analyst, Security Operations and Incident Response Opportunities
@@ -8,10 +8,10 @@
 
 ## 👩‍💻 About Me
 
-I'm an aspiring cybersecurity professional with a strong interest in
+I'm a highly motivated cybersecurity professional with a strong interest in
 Security Operations, threat detection, and incident response.
 
-I'm CompTIA Security+ certified and have completed the NCFE Level 3
+From last 15 months, I have been continuously learning different domains in cybersecurity and built a strong cybersecurity foundation. I'm CompTIA Security+ certified and have completed the NCFE Level 3
 Certificate in Cyber Security as well as Google Professional Cybersecurity certificate, alongside a degree and postgraduate diploma in Information Science.
 
 Through self-directed cybersecurity labs, I've developed practical
